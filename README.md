@@ -5,7 +5,7 @@
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-> Tugas Mata Kuliah Rekayasa Perangkat Lunak — Aplikasi manajemen data mahasiswa berbasis Django dengan fitur autentikasi login dan CRUD data mahasiswa.
+> Praktikum Mata Kuliah Rekayasa Perangkat Lunak — Aplikasi manajemen data mahasiswa berbasis Django dengan fitur autentikasi login dan CRUD data mahasiswa.
 
 ---
 
