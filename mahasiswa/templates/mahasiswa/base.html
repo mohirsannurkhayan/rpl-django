@@ -1,0 +1,114 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}RPL Django{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'mahasiswa/css/style.css' %}">
+  <style>
+    /* Umum */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #f8f9fb;
+      color: #333;
+    }
+
+    /* Navbar */
+    header {
+      background: linear-gradient(90deg, #007bff, #0056b3);
+      color: white;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease, transform 0.2s ease;
+    }
+
+    nav a:hover {
+      color: #ffdd57;
+      transform: scale(1.05);
+    }
+
+    .user-info {
+      background-color: rgba(255, 255, 255, 0.2);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    /* Konten Utama */
+    main {
+      padding: 30px;
+      min-height: calc(100vh - 120px);
+    }
+
+    /* Footer */
+    footer {
+      background-color: #f1f1f1;
+      padding: 12px;
+      text-align: center;
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* Responsif */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+      nav {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Praktikum RPL - Django</h1>
+    <nav>
+      {% if user.is_authenticated %}
+        <span class="user-info">👋 Halo, {{ user.username }}</span>
+        <a href="{% url 'logout' %}">Logout</a>
+      {% else %}
+        <a href="{% url 'login' %}">Login</a>
+      {% endif %}
+    </nav>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Praktikum Rekayasa Perangkat Lunak | Django Authentication</p>
+  </footer>
+
+  <script src="{% static 'mahasiswa/js/main.js' %}"></script>
+</body>
+</html>
