@@ -29,15 +29,19 @@ Aplikasi web berbasis **Django 5.2** untuk mengelola data mahasiswa. Sistem ini 
 
 ### Halaman Login — `/accounts/login/`
 Form login dengan field Username dan Password, tombol **Masuk**.
+<img width="1920" height="1080" alt="Screenshot (478)" src="https://github.com/user-attachments/assets/918c037f-a3a7-431d-ad7d-0b68a071ba9e" />
 
 ### Halaman Daftar Mahasiswa — `/mahasiswa/daftar/`
 Tabel data mahasiswa dengan kolom: NIM, Nama, Program Studi, Angkatan, dan Aksi (Edit / Hapus). Dilengkapi tombol **+ Tambah Mahasiswa** dan info user yang sedang login.
+<img width="1920" height="1080" alt="Screenshot (479)" src="https://github.com/user-attachments/assets/edc663b7-d3dc-4dff-8427-0bdec6096042" />
 
 ### Halaman Tambah Mahasiswa — `/mahasiswa/tambah/`
 Form tambah data dengan field: NIM, Nama Lengkap, Program Studi, Angkatan. Tombol **Simpan Data** dan **Kembali ke Daftar**.
+<img width="1920" height="1080" alt="Screenshot (480)" src="https://github.com/user-attachments/assets/53038843-382a-40ad-8906-ccf18ae1697a" />
 
 ### Halaman Edit Mahasiswa — `/mahasiswa/edit/<id>/`
 Form edit data mahasiswa yang sudah terisi dengan data lama. Tombol **Perbarui Data**, **Kembali ke Daftar**, dan **Hapus Data**.
+<img width="1920" height="1080" alt="Screenshot (481)" src="https://github.com/user-attachments/assets/0e3df6bf-23ab-4bfa-a73d-f9f92c16161f" />
 
 ---
 
